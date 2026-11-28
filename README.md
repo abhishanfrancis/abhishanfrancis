@@ -1,34 +1,25 @@
-# Hi, I’m Abhishan Francis
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,55:155e75,100:14b8a6&height=170&section=header&text=Abhishan%20Francis&fontSize=48&fontColor=ffffff" width="100%" alt="Abhishan Francis" /></p>
 
-I’m a BTech Computer Science and Engineering student specializing in AI and Machine Learning at CHRIST University, Bengaluru. I build tools for people who need to find an answer, verify a document, or keep track of everyday work.
+<h2 align="center">AI, machine learning &amp; web development</h2>
+<p align="center">BTech CSE (AI &amp; ML) student at CHRIST University, Bengaluru.<br/>I build tools for searching documents, verifying identities and managing everyday work.</p>
+<p align="center"><a href="https://linkedin.com/in/abhishanfrancis">LinkedIn</a> · <a href="mailto:abhiiishanfrancis@gmail.com">Email</a> · <a href="https://github.com/abhishanfrancis?tab=repositories">Repositories</a></p>
 
-[LinkedIn](https://linkedin.com/in/abhishanfrancis) · [Email me](mailto:abhiiishanfrancis@gmail.com)
+<h2 align="center">Featured projects</h2>
 
-## Featured projects
+<table><tr>
+<td width="50%" valign="top"><a href="https://github.com/abhishanfrancis/DocQA"><img src="https://raw.githubusercontent.com/abhishanfrancis/DocQA/HEAD/demoo.gif" alt="DocQA document question-answering demo" width="100%" /></a><h3>DocQA</h3><p>Ask a question about a document and see the source passage highlighted beside the answer.</p><p><b>Top 5 of 153 teams</b> · Mission UpSkill India Hackathon</p><a href="https://github.com/abhishanfrancis/DocQA">Repository</a> · <a href="https://doc-qa-nu.vercel.app/">Live demo</a></td>
+<td width="50%" valign="top"><a href="https://github.com/abhishanfrancis/BID_System_V1"><img src="https://github.com/user-attachments/assets/6341a95c-702b-4767-ada8-a3c9ba8ccd99" alt="BID System project preview" width="100%" /></a><h3>BID System</h3><p>Issuers register digital identities and holders verify them through a wallet. The registry stores document hashes on-chain.</p><p><b>Finalist</b> · Explore &amp; Evolve Hackathon</p><a href="https://github.com/abhishanfrancis/BID_System_V1">Repository</a></td>
+</tr></table>
 
-### [DocQA](https://github.com/abhishanfrancis/DocQA) · Document question answering
+**[Employee Attendance & Leave Management](https://github.com/abhishanfrancis/employee-attendance-system)** · An Angular app for recording attendance, requesting leave and reviewing requests from an HR dashboard.
 
-Upload a document and ask a question in plain English. DocQA retrieves relevant passages and highlights the source beside its answer so you can check it for yourself.
+<h2 align="center">Tech stack</h2>
 
-**Top 5 of 153 teams** at the Mission UpSkill India Hackathon. [Try the demo](https://doc-qa-nu.vercel.app/)
+<div align="center">
+<p><b>Languages</b><br/><img src="https://skillicons.dev/icons?i=py,java,c,cpp,ts" alt="Python, Java, C, C++, TypeScript" /></p>
+<p><b>Web development</b><br/><img src="https://skillicons.dev/icons?i=react,angular,nodejs,express" alt="React, Angular, Node.js, Express" /></p>
+<p><b>Databases &amp; tools</b><br/><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,vscode" alt="PostgreSQL, MySQL, MongoDB, Git, GitHub, VS Code" /></p>
+</div>
 
-### [BID System](https://github.com/abhishanfrancis/BID_System_V1) · Blockchain identity verification
-
-Our team built a way for an authorized issuer to issue a digital identity and for its holder to verify it through a wallet. The registry stores hashes on-chain so the underlying personal details stay private.
-
-**Finalist** at the Explore & Evolve Hackathon.
-
-### [Employee Attendance & Leave Management](https://github.com/abhishanfrancis/employee-attendance-system) · Angular application
-
-Employees can mark attendance and request leave. HR can review requests, manage employee records, and see who is present or absent from one dashboard.
-
-## Tools I use
-
-| Area | Languages and tools |
-| --- | --- |
-| Programming | Python, Java, C, C++, TypeScript |
-| Web development | React, Angular, Node.js, Express |
-| Databases | PostgreSQL, MySQL, MongoDB |
-| Development tools | Git, GitHub, VS Code |
-
-I’m currently practicing data structures and algorithms and exploring how retrieval choices affect the answers a document QA system gives.
+<h2 align="center">GitHub activity</h2>
+<p align="center"><a href="https://github.com/abhishanfrancis#js-contribution-activity">Contribution history</a> · <a href="https://github.com/abhishanfrancis?tab=achievements">Achievements</a></p>
