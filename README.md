@@ -1,8 +1,10 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,55:155e75,100:14b8a6&height=170&section=header&text=Abhishan%20Francis&fontSize=48&fontColor=ffffff" width="100%" alt="Abhishan Francis" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,55:155e75,100:14b8a6&height=170&section=header&text=Abhishan%20Francis&fontSize=48&fontColor=ffffff&animation=twinkling" width="100%" alt="Abhishan Francis" /></p>
 
 <h2 align="center">AI, machine learning &amp; web development</h2>
 <p align="center">BTech CSE (AI &amp; ML) student at CHRIST University, Bengaluru.<br/>I build tools for searching documents, verifying identities and managing everyday work.</p>
 <p align="center"><a href="https://linkedin.com/in/abhishanfrancis">LinkedIn</a> · <a href="mailto:abhiiishanfrancis@gmail.com">Email</a> · <a href="https://github.com/abhishanfrancis?tab=repositories">Repositories</a></p>
+
+<p align="center"><img src="./contribution-snake.svg" width="100%" alt="Snake moving across my GitHub contribution calendar, November 2025 to November 2026" /></p>
 
 <h2 align="center">Featured projects</h2>
 
