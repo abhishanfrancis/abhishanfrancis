@@ -28,7 +28,7 @@ I’m a Computer Science Engineering student specializing in AI and Machine Lear
 
 ## GitHub contributions
 
-A Pac-Man-inspired animation based on a snapshot of my public GitHub contribution calendar.
+<!-- A Pac-Man-inspired animation based on a snapshot of my public GitHub contribution calendar. -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhishanfrancis/abhishanfrancis/profile-assets/pacman-dark.svg">
