@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/header/intro-compact-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/header/intro-compact-light.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/header/intro-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header/intro-light.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/header/intro-compact-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/header/intro-compact-light-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/header/intro-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header/intro-light-still.svg">
   <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/header/intro-compact-dark.svg">
   <source media="(max-width: 540px)" srcset="./assets/header/intro-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header/intro-dark.svg">
@@ -21,10 +21,10 @@ I’m a Computer Science Engineering student specializing in AI and Machine Lear
 
 <a href="https://www.abhishanfrancis.me/">
   <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-compact-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/portfolio/portfolio-compact-light.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/portfolio/portfolio-light.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-compact-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/portfolio/portfolio-compact-light-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/portfolio/portfolio-light-still.svg">
   <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-compact-dark.svg">
   <source media="(max-width: 540px)" srcset="./assets/portfolio/portfolio-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-dark.svg">
@@ -91,10 +91,10 @@ I’m a Computer Science Engineering student specializing in AI and Machine Lear
 ## Tech stack
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/toolkit/toolkit-compact-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/toolkit/toolkit-compact-light.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/toolkit/toolkit-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/toolkit-light.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/toolkit/toolkit-compact-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/toolkit/toolkit-compact-light-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/toolkit/toolkit-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/toolkit-light-still.svg">
   <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/toolkit/toolkit-compact-dark.svg">
   <source media="(max-width: 540px)" srcset="./assets/toolkit/toolkit-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit/toolkit-dark.svg">
@@ -104,10 +104,10 @@ I’m a Computer Science Engineering student specializing in AI and Machine Lear
 ---
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/footer/wave-compact-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/footer/wave-compact-light.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/footer/wave-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer/wave-light.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/footer/wave-compact-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/footer/wave-compact-light-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/footer/wave-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer/wave-light-still.svg">
   <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/footer/wave-compact-dark.svg">
   <source media="(max-width: 540px)" srcset="./assets/footer/wave-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/wave-dark.svg">

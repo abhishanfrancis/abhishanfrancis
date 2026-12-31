@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="370" viewBox="0 0 640 370" role="img" aria-labelledby="svg-title">
+<title id="svg-title">Hey, it’s Abhishan Francis. Imagine. Develop. Innovate.</title>
+<style>*{animation:none!important}</style>
+
+<defs>
+  <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f6f1fa"/><stop offset="1" stop-color="#e1d7f1"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#b99bdb" stop-opacity=".64"/><stop offset="1" stop-color="#b99bdb" stop-opacity="0"/></radialGradient>
+  <linearGradient id="thread"><stop stop-color="#405c9b" stop-opacity=".04"/><stop offset=".65" stop-color="#60439a" stop-opacity=".48"/><stop offset="1" stop-color="#256a59" stop-opacity=".56"/></linearGradient>
+  <clipPath id="frame"><rect x="1" y="1" width="638" height="368" rx="27"/></clipPath>
+  <clipPath id="typing"><rect class="type-mask" x="0" y="0" width="537" height="115" transform="translate(-6 -89)"/></clipPath>
+</defs>
+<style>
+  .cursor {opacity:0}
+  @media (prefers-reduced-motion:no-preference) {
+    .drift {animation: drift 16s ease-in-out infinite}
+    .type-mask {animation: type-mask 9s cubic-bezier(.38,.03,.22,1) infinite}
+    .cursor-track {animation: cursor-track 9s cubic-bezier(.38,.03,.22,1) infinite}
+    .cursor {animation: blink 1.15s ease-in-out infinite}
+    .greeting {animation: greeting 9s ease-in-out infinite}
+    .word {animation: word 7.2s ease-in-out infinite}
+    .word-1 {animation-delay:-4.8s}
+    .word-2 {animation-delay:-2.4s}
+    @keyframes drift {
+      0%,100% {transform:translate(-88px,20px)}
+      49% {transform:translate(23px,-30px)}
+    }
+    @keyframes type-mask {
+      0%, 91%, 100% {transform:translate(-6px,-89px) scaleX(0)}
+      22%, 76% {transform:translate(-6px,-89px) scaleX(1)}
+    }
+    @keyframes cursor-track {
+      0%, 91%, 100% {transform:translateX(0px)}
+      22%, 76% {transform:translateX(536px)}
+    }
+    @keyframes blink {0%, 35%, 100% {opacity:.96} 60%, 77% {opacity:.19}}
+    @keyframes greeting {
+      0%,100% {transform:translateY(3px);opacity:.83}
+      23%,76% {transform:translateY(0);opacity:1}
+    }
+    @keyframes word {
+      0%,100% {transform:translateY(0);opacity:.92}
+      18%,35% {transform:translateY(-8px);opacity:1;fill:#272137}
+      72% {transform:translateY(4px);opacity:.68}
+    }
+  }
+</style>
+<g clip-path="url(#frame)" font-family="system-ui,'Segoe UI',sans-serif">
+  <rect width="640" height="370" fill="url(#paper)"/>
+  <g class="drift">
+    <ellipse cx="537" cy="110" rx="465" ry="225" fill="url(#glow)"/>
+    <path d="M166.4 -14 Q467.2 151 749 45 M192.0 -14 Q480.0 130 749 23 M217.6 -14 Q492.8 112 749 7" fill="none" stroke="url(#thread)"/>
+    <circle cx="535" cy="48" r="3.5" fill="#256a59"/>
+  </g>
+  <text x="35" y="64" fill="#272137" font-size="29" font-weight="750" letter-spacing="-2">af<tspan fill="#60439a">.</tspan></text>
+  <text class="greeting" x="35" y="128" fill="#272137" font-size="37" font-weight="500" letter-spacing="-1.65">Hey, it’s</text>
+  <g transform="translate(35 220)">
+    <text clip-path="url(#typing)" x="0" y="0" textLength="526" lengthAdjust="spacingAndGlyphs"
+          fill="#272137" font-size="74" font-weight="720" letter-spacing="-5">Abhishan Francis<tspan fill="#60439a">.</tspan></text>
+    <g class="cursor-track"><rect class="cursor" x="0" y="-53" width="3.5" height="59" rx="1.75" fill="#256a59"/></g>
+  </g>
+  <g font-family="Georgia,serif" font-size="32" font-style="italic" fill="#60439a"><text class="word word-0" x="35" y="279" textLength="154" lengthAdjust="spacingAndGlyphs">IMAGINE.</text><text class="word word-1" x="216" y="279" textLength="168" lengthAdjust="spacingAndGlyphs">DEVELOP.</text><text class="word word-2" x="411" y="279" textLength="186" lengthAdjust="spacingAndGlyphs">INNOVATE.</text></g>
+  <g fill="#554763" font-size="25"><text x="35" y="316">Computer Science, AI &amp; Machine Learning</text><text x="35" y="346">and software development</text></g>
+</g>
+<rect x="1" y="1" width="638" height="368" rx="27" fill="none" stroke="#c4b2dd" stroke-width="1.5"/>
+
+</svg>
