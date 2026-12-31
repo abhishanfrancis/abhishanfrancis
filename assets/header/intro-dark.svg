@@ -1,34 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="355" viewBox="0 0 960 355" role="img" aria-labelledby="title">
-  <title id="title">Hey, it's Abhishan Francis. Imagine. Develop. Innovate.</title>
-  <defs>
-    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#171522"/><stop offset="1" stop-color="#2a233c"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#765692" stop-opacity=".43"/><stop offset="1" stop-color="#765692" stop-opacity="0"/></radialGradient>
-    <clipPath id="frame"><rect x="1" y="1" width="958" height="353" rx="27"/></clipPath>
-    <linearGradient id="thread"><stop stop-color="#586997" stop-opacity=".08"/><stop offset=".61" stop-color="#d0bbfc" stop-opacity=".55"/><stop offset="1" stop-color="#a3e6d0" stop-opacity=".56"/></linearGradient>
-  </defs>
-  <style>
-    text{font-family:system-ui,'Segoe UI',sans-serif}
-    .drift{animation:drift 22s ease-in-out infinite alternate}
-    .entrance{animation:entrance 1.15s cubic-bezier(.2,.78,.2,1) both}
-    .tagline{animation-delay:.13s;font-family:Georgia,serif}
-    @keyframes drift{from{transform:translate(-18px,10px)}to{transform:translate(30px,-16px)}}
-    @keyframes entrance{from{opacity:.6;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
-    @media(prefers-reduced-motion:reduce){.drift,.entrance{animation:none}}
-  </style>
-  <g clip-path="url(#frame)">
-    <rect width="960" height="355" fill="url(#paper)"/>
-    <g class="drift">
-      <ellipse cx="845" cy="95" rx="411" ry="195" fill="url(#glow)"/>
-      <path d="M326.40000000000003 -12 Q700.8 137 991 37 M364.8 -12 Q720 118 991 19 M403.2 -12 Q739.2 100 991 2" fill="none" stroke="url(#thread)" stroke-width="1"/>
-      <circle cx="911" cy="43" r="3.5" fill="#a3e6d0"/>
-    </g>
-    <text x="54" y="65" fill="#f5f0fa" font-size="29" font-weight="750" letter-spacing="-2">af<tspan fill="#d0bbfc">.</tspan></text>
-    <g class="entrance" fill="#f5f0fa">
-      <text x="54" y="127" font-size="39" font-weight="490" letter-spacing="-1.65">Hey, it’s</text>
-      <text x="52" y="218" font-size="86" font-weight="700" letter-spacing="-5.7">Abhishan Francis<tspan fill="#d0bbfc">.</tspan></text>
-    </g>
-    <text class="entrance tagline" x="54" y="285" fill="#d0bbfc" font-size="54" font-style="italic" letter-spacing="-2.25">Imagine. Develop. Innovate.</text>
-    <text x="54" y="323" fill="#c8bfdc" font-size="23">Computer Science, AI &amp; Machine Learning, and software development</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="355" viewBox="0 0 960 355" role="img" aria-labelledby="svg-title">
+<title id="svg-title">Hey, it’s Abhishan Francis. Imagine. Develop. Innovate.</title>
+<g id="still"/><style>:root:has(#still:target) *{animation:none!important}</style>
+
+<defs>
+  <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#171522"/><stop offset="1" stop-color="#2a233c"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#805aa2" stop-opacity=".64"/><stop offset="1" stop-color="#805aa2" stop-opacity="0"/></radialGradient>
+  <linearGradient id="thread"><stop stop-color="#94b7fa" stop-opacity=".04"/><stop offset=".65" stop-color="#d0bbfc" stop-opacity=".48"/><stop offset="1" stop-color="#a3e6d0" stop-opacity=".56"/></linearGradient>
+  <clipPath id="frame"><rect x="1" y="1" width="958" height="353" rx="27"/></clipPath>
+  <clipPath id="typing"><rect class="type-mask" x="0" y="0" width="686" height="115" transform="translate(-6 -89)"/></clipPath>
+</defs>
+<style>
+  .cursor {opacity:0}
+  @media (prefers-reduced-motion:no-preference) {
+    .drift {animation: drift 16s ease-in-out infinite}
+    .type-mask {animation: type-mask 9s cubic-bezier(.38,.03,.22,1) infinite}
+    .cursor-track {animation: cursor-track 9s cubic-bezier(.38,.03,.22,1) infinite}
+    .cursor {animation: blink 1.15s ease-in-out infinite}
+    .greeting {animation: greeting 9s ease-in-out infinite}
+    .word {animation: word 7.2s ease-in-out infinite}
+    .word-1 {animation-delay:-4.8s}
+    .word-2 {animation-delay:-2.4s}
+    @keyframes drift {
+      0%,100% {transform:translate(-88px,20px)}
+      49% {transform:translate(23px,-30px)}
+    }
+    @keyframes type-mask {
+      0%, 91%, 100% {transform:translate(-6px,-89px) scaleX(0)}
+      22%, 76% {transform:translate(-6px,-89px) scaleX(1)}
+    }
+    @keyframes cursor-track {
+      0%, 91%, 100% {transform:translateX(0px)}
+      22%, 76% {transform:translateX(685px)}
+    }
+    @keyframes blink {0%, 35%, 100% {opacity:.96} 60%, 77% {opacity:.19}}
+    @keyframes greeting {
+      0%,100% {transform:translateY(3px);opacity:.83}
+      23%,76% {transform:translateY(0);opacity:1}
+    }
+    @keyframes word {
+      0%,100% {transform:translateY(0);opacity:.92}
+      18%,35% {transform:translateY(-8px);opacity:1;fill:#f5f0fa}
+      72% {transform:translateY(4px);opacity:.68}
+    }
+  }
+</style>
+<g clip-path="url(#frame)" font-family="system-ui,'Segoe UI',sans-serif">
+  <rect width="960" height="355" fill="url(#paper)"/>
+  <g class="drift">
+    <ellipse cx="857" cy="110" rx="465" ry="225" fill="url(#glow)"/>
+    <path d="M249.6 -14 Q700.8 151 1069 45 M288.0 -14 Q720.0 130 1069 23 M326.4 -14 Q739.2 112 1069 7" fill="none" stroke="url(#thread)"/>
+    <circle cx="855" cy="48" r="3.5" fill="#a3e6d0"/>
   </g>
-  <rect x="1" y="1" width="958" height="353" rx="27" fill="none" stroke="#413953" stroke-width="1.5"/>
+  <text x="54" y="64" fill="#f5f0fa" font-size="29" font-weight="750" letter-spacing="-2">af<tspan fill="#d0bbfc">.</tspan></text>
+  <text class="greeting" x="54" y="128" fill="#f5f0fa" font-size="39" font-weight="500" letter-spacing="-1.65">Hey, it’s</text>
+  <g transform="translate(54 220)">
+    <text clip-path="url(#typing)" x="0" y="0" textLength="675" lengthAdjust="spacingAndGlyphs"
+          fill="#f5f0fa" font-size="91" font-weight="720" letter-spacing="-5">Abhishan Francis<tspan fill="#d0bbfc">.</tspan></text>
+    <g class="cursor-track"><rect class="cursor" x="0" y="-53" width="3.5" height="59" rx="1.75" fill="#a3e6d0"/></g>
+  </g>
+  <g font-family="Georgia,serif" font-size="42" font-style="italic" fill="#d0bbfc"><text class="word word-0" x="54" y="279" textLength="196" lengthAdjust="spacingAndGlyphs">IMAGINE.</text><text class="word word-1" x="290" y="279" textLength="212" lengthAdjust="spacingAndGlyphs">DEVELOP.</text><text class="word word-2" x="540" y="279" textLength="235" lengthAdjust="spacingAndGlyphs">INNOVATE.</text></g>
+  <g fill="#d1c6de" font-size="23"><text x="54" y="323">Computer Science, AI &amp; Machine Learning, and software development</text></g>
+</g>
+<rect x="1" y="1" width="958" height="353" rx="27" fill="none" stroke="#514763" stroke-width="1.5"/>
+
 </svg>

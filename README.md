@@ -1,8 +1,12 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/header/intro-compact-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/header/intro-compact-light.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/header/intro-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header/intro-light.svg#still">
   <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/header/intro-compact-dark.svg">
   <source media="(max-width: 540px)" srcset="./assets/header/intro-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header/intro-dark.svg">
-  <img width="100%" src="./assets/header/intro-light.svg" alt="Hey, it's Abhishan Francis. Imagine. Develop. Innovate. Computer Science, AI and machine learning, and software development.">
+  <img width="100%" src="./assets/header/intro-light.svg" alt="Hey, it&#x27;s Abhishan Francis. Imagine. Develop. Innovate. Computer Science, AI and machine learning, and software development.">
 </picture>
 
 <p align="center">
@@ -17,11 +21,15 @@ I’m a Computer Science Engineering student specializing in AI and Machine Lear
 
 <a href="https://www.abhishanfrancis.me/">
   <picture>
-    <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-compact-dark.webp">
-    <source media="(max-width: 540px)" srcset="./assets/portfolio/portfolio-compact-light.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-dark.webp">
-    <img width="100%" src="./assets/portfolio/portfolio-light.webp" alt="Visit my portfolio. The af. homepage pairs my portrait with moving Imagine, Develop, and Innovate typography.">
-  </picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-compact-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/portfolio/portfolio-compact-light.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/portfolio/portfolio-light.svg#still">
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-compact-dark.svg">
+  <source media="(max-width: 540px)" srcset="./assets/portfolio/portfolio-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/portfolio-dark.svg">
+  <img width="100%" src="./assets/portfolio/portfolio-light.svg" alt="Visit my portfolio. The af. homepage pairs my portrait with moving Imagine, Develop, and Innovate typography.">
+</picture>
 </a>
 
 <p align="right"><a href="https://www.abhishanfrancis.me/">Visit the portfolio ↗</a></p>
@@ -82,27 +90,26 @@ I’m a Computer Science Engineering student specializing in AI and Machine Lear
 
 ## Tech stack
 
-**Programming languages**<br>
-<img src="./assets/icons/python.svg" width="22" height="22" alt="">&nbsp;Python &emsp;<img src="./assets/icons/java.svg" width="22" height="22" alt="">&nbsp;Java &emsp;<img src="./assets/icons/c.svg" width="22" height="22" alt="">&nbsp;C &emsp;<img src="./assets/icons/javascript.svg" width="22" height="22" alt="">&nbsp;JavaScript &emsp;<img src="./assets/icons/sql.svg" width="22" height="22" alt="">&nbsp;SQL
-
-**Frontend development**<br>
-<img src="./assets/icons/html5.svg" width="22" height="22" alt="">&nbsp;HTML5 &emsp;<img src="./assets/icons/css3.svg" width="22" height="22" alt="">&nbsp;CSS3 &emsp;<img src="./assets/icons/react.svg" width="22" height="22" alt="">&nbsp;React &emsp;<img src="./assets/icons/astro.svg" width="22" height="22" alt="">&nbsp;Astro &emsp;<img src="./assets/icons/streamlit.svg" width="22" height="22" alt="">&nbsp;Streamlit
-
-**Backend development**<br>
-<img src="./assets/icons/fastapi.svg" width="22" height="22" alt="">&nbsp;FastAPI &emsp;<img src="./assets/icons/nodejs.svg" width="22" height="22" alt="">&nbsp;Node.js
-
-**AI &amp; machine learning**<br>
-<img src="./assets/icons/tensorflow.svg" width="22" height="22" alt="">&nbsp;TensorFlow &emsp;<img src="./assets/icons/keras.svg" width="22" height="22" alt="">&nbsp;Keras &emsp;<img src="./assets/icons/scikitlearn.svg" width="22" height="22" alt="">&nbsp;Scikit-learn &emsp;<img src="./assets/icons/numpy.svg" width="22" height="22" alt="">&nbsp;NumPy &emsp;<img src="./assets/icons/pandas.svg" width="22" height="22" alt="">&nbsp;Pandas &emsp;<img src="./assets/icons/nltk.svg" width="22" height="22" alt="">&nbsp;NLTK &emsp;<img src="./assets/icons/googlegemini.svg" width="22" height="22" alt="">&nbsp;Google Gemini
-
-**Databases**<br>
-<img src="./assets/icons/mysql.svg" width="22" height="22" alt="">&nbsp;MySQL &emsp;<img src="./assets/icons/mongodb.svg" width="22" height="22" alt="">&nbsp;MongoDB &emsp;<img src="./assets/icons/firebase.svg" width="22" height="22" alt="">&nbsp;Firebase
-
-**Cloud &amp; DevOps**<br>
-<img src="./assets/icons/aws.svg" width="22" height="22" alt="">&nbsp;AWS &emsp;<img src="./assets/icons/azure.svg" width="22" height="22" alt="">&nbsp;Microsoft Azure &emsp;<img src="./assets/icons/vercel.svg" width="22" height="22" alt="">&nbsp;Vercel &emsp;<img src="./assets/icons/docker.svg" width="22" height="22" alt="">&nbsp;Docker &emsp;<img src="./assets/icons/kubernetes.svg" width="22" height="22" alt="">&nbsp;Kubernetes &emsp;<img src="./assets/icons/githubactions.svg" width="22" height="22" alt="">&nbsp;GitHub Actions
-
-**Developer tools &amp; IoT**<br>
-<img src="./assets/icons/git.svg" width="22" height="22" alt="">&nbsp;Git &emsp;<img src="./assets/icons/github.svg" width="22" height="22" alt="">&nbsp;GitHub &emsp;<img src="./assets/icons/vscode.svg" width="22" height="22" alt="">&nbsp;VS Code &emsp;<img src="./assets/icons/googlecolab.svg" width="22" height="22" alt="">&nbsp;Google Colab &emsp;<img src="./assets/icons/linux.svg" width="22" height="22" alt="">&nbsp;Linux &emsp;<img src="./assets/icons/arduino.svg" width="22" height="22" alt="">&nbsp;Arduino &emsp;<img src="./assets/icons/esp32.svg" width="22" height="22" alt="">&nbsp;ESP32
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/toolkit/toolkit-compact-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/toolkit/toolkit-compact-light.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/toolkit/toolkit-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/toolkit-light.svg#still">
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/toolkit/toolkit-compact-dark.svg">
+  <source media="(max-width: 540px)" srcset="./assets/toolkit/toolkit-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit/toolkit-dark.svg">
+  <img width="100%" src="./assets/toolkit/toolkit-light.svg" alt="Programming languages: Python, Java, C, JavaScript, SQL; Frontend development: HTML5, CSS3, React, Astro, Streamlit; Backend development: FastAPI, Node.js; AI &amp; machine learning: TensorFlow, Keras, Scikit-learn, NumPy, Pandas, NLTK, Google Gemini; Databases: MySQL, MongoDB, Firebase; Cloud &amp; DevOps: AWS, Microsoft Azure, Vercel, Docker, Kubernetes, GitHub Actions; Developer tools &amp; IoT: Git, GitHub, VS Code, Google Colab, Linux, Arduino, ESP32">
+</picture>
 
 ---
 
-<p align="center"><i>Imagine. Develop. Innovate.</i></p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/footer/wave-compact-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 540px)" srcset="./assets/footer/wave-compact-light.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/footer/wave-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer/wave-light.svg#still">
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./assets/footer/wave-compact-dark.svg">
+  <source media="(max-width: 540px)" srcset="./assets/footer/wave-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/wave-dark.svg">
+  <img width="100%" src="./assets/footer/wave-light.svg" alt="Imagine. Develop. Innovate.">
+</picture>
